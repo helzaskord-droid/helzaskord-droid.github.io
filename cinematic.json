@@ -1,0 +1,16 @@
+{
+  "waitTimeDuration": 5,
+  "skipButtonTime": 1,
+  "videos": [
+    {
+      "comment": "синематик информатор",
+      "videoName": "intro_cinematic",
+      "skipFlag": 0
+    },
+    {
+      "comment": "синематик конец",
+      "videoName": "drift_cinematic-1",
+      "skipFlag": 0
+    }
+  ]
+}
